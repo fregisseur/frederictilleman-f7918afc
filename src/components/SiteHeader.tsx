@@ -128,7 +128,7 @@ const SiteHeader = () => {
                 to={link.href}
                 onClick={() => setMenuOpen(false)}
                 style={accent ? (active ? { color: accent, ["--nav-hover" as never]: accent } : { ["--nav-hover" as never]: accent }) : undefined}
-                className={`text-2xl md:text-3xl tracking-widest transition-colors duration-300 ${
+                className={`text-sm tracking-widest transition-colors duration-300 ${
                   active
                     ? accent
                       ? "font-bold [&:hover]:!text-[var(--nav-hover)]"
