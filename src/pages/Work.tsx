@@ -6,7 +6,6 @@ import JsonLd from "@/components/JsonLd";
 import { Link, useLocation } from "react-router-dom";
 import { usePageMeta } from "@/hooks/usePageMeta";
 
-import { Star } from "lucide-react";
 const heroWorkImage = "/images/hero/hero-work.webp";
 
 const logoBrusselsAirport = "/images/logos/brussels-airport.webp";
@@ -314,11 +313,13 @@ const Work = () => {
                 key={r.name}
                 className="bg-background p-6 md:p-8 flex flex-col gap-4"
               >
-                <div className="flex items-center gap-1 text-primary">
-                  {Array.from({ length: 5 }).map((_, i) => (
-                    <Star key={i} className="w-4 h-4 fill-current" />
-                  ))}
-                </div>
+                <img
+                  src="/images/scribbles/sterren.png"
+                  alt=""
+                  aria-hidden="true"
+                  loading="lazy"
+                  className="h-auto w-[96px] max-w-none select-none self-start"
+                />
                 <p className="text-foreground/80 text-sm md:text-base leading-relaxed">
                   "{r.text}"
                 </p>
