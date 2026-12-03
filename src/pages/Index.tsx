@@ -102,7 +102,7 @@ const Index = () => {
             description={
               <>
                 <p>
-                  Weet je nog hoe Wallace &amp; Gromit, Shaun the Sheep en Chicken Run je betoverden? Stop-motion is de techniek achter deze wonderlijke animatiefilms. En nu is het jouw beurt om de magie te ervaren!
+                  Een bol klei die pootjes krijgt en wegloopt, een LEGO-mannetje dat door beeld racet of een dino die de stad op stelten zet? Met stop-motion kan het allemaal!
                 </p>
                 <p>Tijdens deze workshop:</p>
                 <ul className="space-y-2 list-none">
