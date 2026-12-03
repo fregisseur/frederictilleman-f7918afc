@@ -179,6 +179,7 @@ const Work = () => {
                     aria-hidden="true"
                     loading="lazy"
                     className="h-auto w-auto max-h-none max-w-none"
+                    style={{ transform: "scale(0.8)" }}
                   />
                 </div>
                 <p className="text-muted-foreground text-base leading-relaxed pt-2">
