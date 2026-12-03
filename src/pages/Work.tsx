@@ -143,6 +143,7 @@ const Work = () => {
           src={heroWorkImage}
           alt="Illustratie Hannah en de Krokodil"
           className="absolute inset-0 w-full h-full object-cover"
+          style={{ filter: "brightness(0.9) saturate(1.1)" }}
           width={1920}
           height={1080}
         />
