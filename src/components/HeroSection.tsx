@@ -5,6 +5,7 @@ const HeroSection = () => {
         src="/images/hero/hero-workshop.webp"
         alt="Workshop stop-motion animatie met kinderen"
         className="absolute inset-0 w-full h-full object-cover"
+        style={{ filter: "brightness(0.8)" }}
         width={1920}
         height={1080}
       />
