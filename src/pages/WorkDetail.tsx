@@ -139,13 +139,13 @@ const WorkDetail = () => {
         <div className="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-3 gap-12">
           <div className="lg:col-span-2">
             <h1
-              className="text-3xl md:text-5xl font-normal text-foreground mb-8"
+              className="text-3xl md:text-4xl font-normal text-foreground mb-8"
               style={{ fontFamily: "'Inria Serif', serif", fontStyle: "italic" }}
             >
               {item.detailTitle ?? item.title}
             </h1>
             {item.description && (
-              <p className="text-foreground/80 text-base md:text-lg leading-relaxed whitespace-pre-line">
+              <p className="text-foreground/80 text-base leading-relaxed whitespace-pre-line">
                 {item.description}
               </p>
             )}

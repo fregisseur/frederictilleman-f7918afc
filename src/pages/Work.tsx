@@ -26,7 +26,7 @@ const logoVlaamseOverheid = "/images/logos/vlaamse-overheid.webp";
 const aanpak = [
   {
     doodle: "/images/scribbles/tekstballon.png",
-    doodleClass: "w-[129px]",
+    doodleClass: "w-[127px]",
     title: "Jouw verhaal",
     description: "Jij vertelt wat je voor ogen hebt. Ik denk met je mee en probeer snel te snappen waar het echt om draait. Een uitgebreide briefing mag, maar een krabbel op papier vind ik even goed.",
   },
