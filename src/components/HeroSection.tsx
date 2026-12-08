@@ -21,7 +21,7 @@ const HeroSection = () => {
           <span className="text-primary">met wilde ideeën</span>
         </h1>
         <p className="text-lg md:text-xl text-primary-foreground/90 max-w-2xl mb-10 font-light fade-up" style={{ animationDelay: "0.15s" }}>
-          In een paar uur maken deelnemers hun eigen animatievideo of kortfilm. Helemaal van nul en met hun eigen handen.
+          Van ‘zou dat lukken?’ naar ‘kijk, zelfgemaakt!’ in een paar uur.
         </p>
         <a
           href="#workshops"
