@@ -22,6 +22,7 @@ const logoWillux = "/images/logos/willux.webp";
 const logoStoffels = "/images/logos/stoffels.webp";
 const logoUGent = "/images/logos/ugent.webp";
 const logoVlaamseOverheid = "/images/logos/vlaamse-overheid.webp";
+const logoAntwerpen = "/images/logos/antwerpen.webp";
 
 const aanpak = [
   {
@@ -59,6 +60,7 @@ const clientLogos = [
   { name: "Stoffels", src: logoStoffels },
   { name: "UGent", src: logoUGent },
   { name: "Vlaamse Overheid", src: logoVlaamseOverheid },
+  { name: "Stad Antwerpen", src: logoAntwerpen },
 ];
 
 const reviews = [
@@ -248,7 +250,7 @@ const Work = () => {
           </p>
           <div className="flex flex-wrap justify-center items-center gap-x-10 gap-y-6">
             {clientLogos.map((client) => {
-              const isLargeLogo = ["Woestijnvis", "Côte d'Or", "Stoffels", "UGent", "Vlaamse Overheid"].includes(client.name);
+              const isLargeLogo = ["Woestijnvis", "Côte d'Or", "Stoffels", "UGent", "Vlaamse Overheid", "Stad Antwerpen"].includes(client.name);
               const isBigLogo = client.name === "Willux";
               return (
                 <img
