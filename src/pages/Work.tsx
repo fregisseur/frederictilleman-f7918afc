@@ -250,7 +250,7 @@ const Work = () => {
           </p>
           <div className="flex flex-wrap justify-center items-center gap-x-10 gap-y-6">
             {clientLogos.map((client) => {
-              const isLargeLogo = ["Woestijnvis", "Côte d'Or", "Stoffels", "UGent", "Vlaamse Overheid", "Stad Antwerpen"].includes(client.name);
+              const isLargeLogo = ["Woestijnvis", "Côte d'Or", "Stoffels", "UGent", "Vlaamse Overheid"].includes(client.name);
               const isBigLogo = client.name === "Willux";
               return (
                 <img
@@ -258,7 +258,7 @@ const Work = () => {
                   src={client.src}
                   alt={client.name}
                   className={`w-auto object-contain grayscale hover:opacity-90 transition-opacity duration-300 ${
-                    isLargeLogo ? "h-[42px] md:h-12 opacity-60" : isBigLogo ? "h-[18px] md:h-[21px] opacity-50" : "h-6 md:h-[30px] opacity-50"
+                    client.name === "Stad Antwerpen" ? "h-6 md:h-[30px] opacity-60" : isLargeLogo ? "h-[42px] md:h-12 opacity-60" : isBigLogo ? "h-[18px] md:h-[21px] opacity-50" : "h-6 md:h-[30px] opacity-50"
                   }`}
                   loading="lazy"
                 />
