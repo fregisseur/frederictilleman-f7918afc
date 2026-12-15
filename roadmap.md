@@ -28,3 +28,4 @@
 - [x] Sluitkruisje rood bij hover zonder gele achtergrond; "MENU" in caps op smalle schermen; witte vakken zonder omlijning (aanpak, reviews, workshoppagina)
 - [x] Tekst- en tekenformaten op alle pagina's vergeleken; projecttitels en -beschrijvingen gelijkgetrokken en beide tekstballonnen op 127px breed gezet
 - [x] Homepage herstructureren: Dit maak ik, In goed gezelschap, Even voorstellen, drie reviews, Creatieve workshops en bestaande CTA; Misschien klinkt dit bekend? en Hoe pak ik het aan? verwijderen; alleen in preview testen
+- [x] Homepage: titel Dit maak ik verwijderen, secties afwisselend wit/gebroken wit maken en workshoptekst vervangen

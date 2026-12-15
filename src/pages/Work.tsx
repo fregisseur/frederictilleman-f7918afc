@@ -118,11 +118,8 @@ const Work = () => {
       </section>
 
       {/* Portfolio grid */}
-      <section id="eerder-werk" className="py-20 px-6 bg-surface-warm scroll-mt-24">
+      <section id="eerder-werk" className="py-20 px-6 scroll-mt-24">
         <div className="max-w-5xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-normal text-black text-center mb-12" style={{ fontFamily: "'Inria Serif', serif", fontStyle: "italic" }}>
-            Dit maak ik
-          </h2>
           <div className="relative">
             <img
               src="/images/scribbles/oogjes.png"
@@ -137,7 +134,7 @@ const Work = () => {
       </section>
 
       {/* Client logos */}
-      <section className="relative overflow-x-clip py-16 px-6">
+      <section className="relative overflow-x-clip py-16 px-6 bg-surface-warm">
         <img
           src="/images/scribbles/krul-1.png"
           alt=""
@@ -188,7 +185,7 @@ const Work = () => {
       </section>
 
       {/* Reviews */}
-      <section className="py-20 px-6">
+      <section className="py-20 px-6 bg-surface-warm">
         <div className="relative max-w-5xl mx-auto">
           <img
             src="/images/scribbles/krokodil.png"
@@ -231,13 +228,13 @@ const Work = () => {
       </section>
 
       {/* Creatieve workshops */}
-      <section className="py-20 px-6 bg-surface-warm text-center">
+      <section className="py-20 px-6 text-center">
         <div className="max-w-3xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-normal text-black mb-6" style={{ fontFamily: "'Inria Serif', serif", fontStyle: "italic" }}>
             Creatieve workshops
           </h2>
           <p className="text-muted-foreground text-base leading-relaxed mb-8">
-            Samen creatief aan de slag? In mijn workshops stop-motion en film maken kinderen, jongeren en teams hun eigen filmpje — van eerste idee tot eindresultaat.
+            Samen een filmpje maken? In mijn workshops stop-motion en film bedenken kinderen en jongeren hun eigen verhaal en brengen ze het zelf in beeld.
           </p>
           <Link to="/workshops" className="btn-primary">
             Bekijk de workshops
