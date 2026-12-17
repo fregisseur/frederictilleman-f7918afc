@@ -1,0 +1,3 @@
+[build]
+  command = "mkdir -p website && tar -xzf website.tar.gz -C website && tar -xzf video.tar.gz -C website"
+  publish = "website"
